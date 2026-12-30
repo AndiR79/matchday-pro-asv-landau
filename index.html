@@ -6863,6 +6863,12 @@ body.proposal-v2 .opp-sheet-inline-slot .qs-court-grid {
     }
   })();
 </script>
-
-</body>  
+ <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    });
+  }
+</script>
+</body>
 </html>
